@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { useRef } from 'react';
+import { useRef, useEffect } from 'react';
 import { useInView } from 'framer-motion';
 import Navigation from '../../components/Navigation';
 import Footer from '../../components/Footer';
@@ -12,7 +12,7 @@ import * as SimpleIcons from 'react-icons/si';
 
 export default function InfraSkillsPage() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true });
+  const isInView = useInView(ref, { once: false, amount: 0.3 });
 
   const infraSkills = [
     { name: 'AWS', level: 85, icon: 'SiAws', color: 'text-orange-500' },
@@ -30,10 +30,10 @@ export default function InfraSkillsPage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900">
       <Navigation />
-      <main className="pt-32 pb-16 px-4">
+      <main className="min-h-screen flex flex-col justify-center pb-16 px-4">
         <div className="max-w-6xl mx-auto">
           <Link
-            href="/#skills"
+            href="/"
             className="inline-flex items-center text-gray-400 hover:text-white transition-colors mb-8"
           >
             <ArrowLeft className="w-5 h-5 mr-2" />
@@ -47,13 +47,13 @@ export default function InfraSkillsPage() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <h1 className="text-5xl font-bold mb-4 bg-gradient-to-r from-orange-400 to-red-400 bg-clip-text text-transparent">
-              Infrastructure Skills
-            </h1>
-            <div className="w-24 h-1.5 bg-gradient-to-r from-orange-400 to-red-400 mx-auto mb-6 rounded-full"></div>
-            <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-              インフラストラクチャー・DevOps・SREにおける技術スタックとスキルレベル
-            </p>
+              <h1 className="text-5xl font-bold mb-4 bg-gradient-to-r from-orange-400 to-red-400 bg-clip-text text-transparent">
+                Infrastructure Skills
+              </h1>
+              <div className="w-24 h-1.5 bg-gradient-to-r from-orange-400 to-red-400 mx-auto mb-6 rounded-full"></div>
+              <p className="text-gray-300 text-lg max-w-2xl mx-auto">
+                インフラストラクチャー・DevOps・SREにおける技術スタックとスキルレベル
+              </p>
           </motion.div>
 
           <div className="grid grid-cols-2 md:grid-cols-5 gap-8 mb-16">

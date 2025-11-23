@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { useRef } from 'react';
+import { useRef, useEffect } from 'react';
 import { useInView } from 'framer-motion';
 import Navigation from '../../components/Navigation';
 import Footer from '../../components/Footer';
@@ -12,7 +12,7 @@ import * as SimpleIcons from 'react-icons/si';
 
 export default function FrontendSkillsPage() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true });
+  const isInView = useInView(ref, { once: false, amount: 0.3 });
 
   const frontendSkills = [
     { name: 'TypeScript', level: 75, icon: 'SiTypescript' },
@@ -24,11 +24,11 @@ export default function FrontendSkillsPage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900">
       <Navigation />
-      <main className="pt-32 pb-16 px-4">
+      <main className="min-h-screen flex flex-col justify-center pb-16 px-4">
         <div className="max-w-5xl mx-auto">
           {/* Back Button */}
           <Link
-            href="/#skills"
+            href="/"
             className="inline-flex items-center text-gray-400 hover:text-white transition-colors mb-8"
           >
             <ArrowLeft className="w-5 h-5 mr-2" />
@@ -43,13 +43,13 @@ export default function FrontendSkillsPage() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <h1 className="text-5xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-              Frontend Skills
-            </h1>
-            <div className="w-24 h-1.5 bg-gradient-to-r from-blue-400 to-cyan-400 mx-auto mb-6 rounded-full"></div>
-            <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-              フロントエンド開発における技術スタックとスキルレベル
-            </p>
+              <h1 className="text-5xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+                Frontend Skills
+              </h1>
+              <div className="w-24 h-1.5 bg-gradient-to-r from-blue-400 to-cyan-400 mx-auto mb-6 rounded-full"></div>
+              <p className="text-gray-300 text-lg max-w-2xl mx-auto">
+                フロントエンド開発における技術スタックとスキルレベル
+              </p>
           </motion.div>
 
           {/* Skills Grid */}
