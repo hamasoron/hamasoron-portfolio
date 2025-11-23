@@ -10,6 +10,7 @@ export default function Navigation() {
 
   const navLinks = [
     { name: 'Home', href: '/' },
+    { name: 'Profile', href: '#about' },
     { name: 'Tech Stack', href: '#skills' },
     { name: 'Certifications', href: '#certifications' },
     { name: 'Contact', href: '#contact' },

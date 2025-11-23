@@ -1,5 +1,6 @@
 import Navigation from './components/Navigation';
 import Hero from './components/Hero';
+import About from './components/About';
 import SkillsOverview from './components/SkillsOverview';
 import CertificationsOverview from './components/CertificationsOverview';
 import Contact from './components/Contact';
@@ -11,6 +12,7 @@ export default function Home() {
       <Navigation />
       <main className="pt-16">
         <Hero />
+        <About />
         <SkillsOverview />
         <CertificationsOverview />
         <Contact />
