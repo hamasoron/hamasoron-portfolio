@@ -6,14 +6,14 @@
 
 ### ステップ 1: プロジェクトを開く
 
-現在、プロジェクトは `C:\Users\henta\Desktop\modern-portfolio` にあります。
+現在、プロジェクトは `C:\Users\henta\Desktop\hamasoron-portfolio` にあります。
 
 ### ステップ 2: 依存関係をインストール
 
 ターミナルを開いて、以下を実行：
 
 ```bash
-cd modern-portfolio
+cd hamasoron-portfolio
 npm install
 ```
 

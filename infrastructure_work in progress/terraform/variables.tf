@@ -15,7 +15,7 @@ variable "environment" {
 variable "project_name" {
   description = "Project name"
   type        = string
-  default     = "modern-portfolio"
+  default     = "hamasoron-portfolio"
 }
 
 variable "vpc_cidr" {
@@ -33,7 +33,7 @@ variable "availability_zones" {
 variable "container_image" {
   description = "Docker image for ECS task"
   type        = string
-  default     = "modern-portfolio:latest"
+  default     = "hamasoron-portfolio:latest"
 }
 
 variable "container_port" {

@@ -42,7 +42,7 @@
 ```bash
 # リポジトリをクローン
 git clone <repository-url>
-cd modern-portfolio
+cd hamasoron-portfolio
 
 # 依存関係をインストール
 npm install
@@ -82,16 +82,16 @@ docker-compose down
 
 ```bash
 # イメージをビルド
-docker build -t modern-portfolio .
+docker build -t hamasoron-portfolio .
 
 # コンテナを起動
-docker run -p 3000:3000 modern-portfolio
+docker run -p 3000:3000 hamasoron-portfolio
 ```
 
 ## 📁 プロジェクト構造
 
 ```
-modern-portfolio/
+hamasoron-portfolio/
 ├── app/
 │   ├── components/        # Reactコンポーネント
 │   │   ├── Header.tsx     # ヘッダーナビゲーション

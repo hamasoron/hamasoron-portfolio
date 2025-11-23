@@ -5,7 +5,7 @@
 ## 📂 ディレクトリ構造
 
 ```
-modern-portfolio/
+hamasoron-portfolio/
 ├── 📁 app/                         # Next.js App Directory
 │   ├── 📁 components/              # Reactコンポーネント
 │   │   ├── Header.tsx              # ヘッダー・ナビゲーション

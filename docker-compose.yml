@@ -10,5 +10,5 @@ services:
     environment:
       - NODE_ENV=production
     restart: unless-stopped
-    container_name: modern-portfolio
+    container_name: hamasoron-portfolio
 

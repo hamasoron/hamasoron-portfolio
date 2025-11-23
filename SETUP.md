@@ -16,7 +16,7 @@
 ### 1. 依存関係のインストール
 
 ```bash
-cd modern-portfolio
+cd hamasoron-portfolio
 npm install
 ```
 
@@ -57,10 +57,10 @@ docker-compose down
 
 ```bash
 # イメージをビルド
-docker build -t modern-portfolio .
+docker build -t hamasoron-portfolio .
 
 # コンテナを起動
-docker run -p 3000:3000 modern-portfolio
+docker run -p 3000:3000 hamasoron-portfolio
 ```
 
 ## ✏️ カスタマイズ
